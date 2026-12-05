@@ -289,19 +289,8 @@ Bentuk kanan linear terhadap $d$, jadi $B'$ dan $\delta$ dicari dengan regresi l
 
 ### 4.10 Diagram alur
 
-```
-video side-by-side ─► pisah kiri/kanan ─► remap (undistort + rektifikasi)
-                                              │
-                ┌─────────────────────────────┼──────────────────────────┐
-                ▼                             ▼                          ▼
-       koreksi gain + MOG2            StereoSGBM (disparity)       HSV inRange
-       ─► mask subjek                       │                    ─► mask objek
-                │                            │                          │
-                └──► median disparity ◄──────┴──────► median disparity ◄┘
-                          │ Z = f*B/d                      │ Z = f*B/d
-                          ▼                                ▼
-              tinggi = h_px * Z / f            P, L = sisi_px * Z / f
-```
+<p align="center"><img src="docs/diagram_alur.svg" width="680"></p>
+<p align="center"><i>Gambar 1. Diagram alur program pengukuran</i></p>
 
 ---
 
