@@ -1,0 +1,11 @@
+{
+  "ringkasan": "hasil/rekaman_20261205_214747_ringkasan.json",
+  "pembanding": [
+    {"nama": "Tinggi subjek (Rasya)",          "asli_cm": 171, "segmen": "berdiri", "ukuran": "subjek.tinggi_cm"},
+    {"nama": "Objek - panjang (muka depan)",   "asli_cm": 22,  "segmen": "depan",   "ukuran": "objek.sisi_panjang_cm"},
+    {"nama": "Objek - tinggi (muka depan)",    "asli_cm": 21,  "segmen": "depan",   "ukuran": "objek.sisi_pendek_cm"},
+    {"nama": "Objek - lebar/tebal (samping)",  "asli_cm": 12,  "segmen": "samping", "ukuran": "objek.sisi_pendek_cm"},
+    {"nama": "Objek - panjang (muka belakang)","asli_cm": 22,  "segmen": "belakang","ukuran": "objek.sisi_panjang_cm"},
+    {"nama": "Objek - tinggi (muka belakang)", "asli_cm": 21,  "segmen": "belakang","ukuran": "objek.sisi_pendek_cm"}
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "video": "rekaman_20261205_214747.avi",
+  "kalibrasi": {
+    "f_px": 400.663,
+    "baseline_cm": 11.021,
+    "baseline_chessboard_cm": 10.3572,
+    "disparity_offset_px": 3.198,
+    "num_disparities": 48
+  },
+  "disparity_valid_median": 0.771,
+  "segmen": {
+    "depan": {
+      "waktu_s": [
+        31.9,
+        35.1
+      ],
+      "jumlah_frame": 48,
+      "subjek": {
+        "tinggi_cm": {
+          "median": 183.08,
+          "mean": 183.2,
+          "std": 0.98,
+          "n": 48
+        },
+        "jarak_cm": {
+          "median": 274.73,
+          "mean": 274.71,
+          "std": 1.46,
+          "n": 48
+        }
+      },
+      "objek": {
+        "sisi_panjang_cm": {
+          "median": 22.27,
+          "mean": 22.27,
+          "std": 0.82,
+          "n": 45
+        },
+        "sisi_pendek_cm": {
+          "median": 21.95,
+          "mean": 21.2,
+          "std": 3.4,
+          "n": 45
+        },
+        "jarak_cm": {
+          "median": 253.08,
+          "mean": 252.91,
+          "std": 2.35,
+          "n": 45
+        }
+      }
+    },
+    "samping": {
+      "waktu_s": [
+        35.5,
+        37.6
+      ],
+      "jumlah_frame": 32,
+      "subjek": {
+        "tinggi_cm": {
+          "median": 183.76,
+          "mean": 183.99,
+          "std": 2.15,
+          "n": 24
+        },
+        "jarak_cm": {
+          "median": 274.73,
+          "mean": 233.78,
+          "std": 73.33,
+          "n": 32
+        }
+      },
+      "objek": {
+        "sisi_panjang_cm": {
+          "median": 13.61,
+          "mean": 14.32,
+          "std": 2.33,
+          "n": 24
+        },
+        "sisi_pendek_cm": {
+          "median": 12.49,
+          "mean": 12.44,
+          "std": 0.57,
+          "n": 24
+        },
+        "jarak_cm": {
+          "median": 246.46,
+          "mean": 248.51,
+          "std": 6.71,
+          "n": 24
+        }
+      }
+    },
+    "belakang": {
+      "waktu_s": [
+        38.5,
+        40.3
+      ],
+      "jumlah_frame": 27,
+      "subjek": {
+        "tinggi_cm": {
+          "median": 183.05,
+          "mean": 184.35,
+          "std": 2.59,
+          "n": 25
+        },
+        "jarak_cm": {
+          "median": 273.66,
+          "mean": 263.38,
+          "std": 44.27,
+          "n": 27
+        }
+      },
+      "objek": {
+        "sisi_panjang_cm": {
+          "median": 23.07,
+          "mean": 23.13,
+          "std": 1.02,
+          "n": 25
+        },
+        "sisi_pendek_cm": {
+          "median": 21.87,
+          "mean": 21.91,
+          "std": 0.73,
+          "n": 25
+        },
+        "jarak_cm": {
+          "median": 251.28,
+          "mean": 251.27,
+          "std": 5.08,
+          "n": 25
+        }
+      }
+    },
+    "berdiri": {
+      "waktu_s": [
+        8.3,
+        23.5
+      ],
+      "jumlah_frame": 228,
+      "subjek": {
+        "tinggi_cm": {
+          "median": 182.37,
+          "mean": 182.03,
+          "std": 4.08,
+          "n": 228
+        },
+        "jarak_cm": {
+          "median": 274.73,
+          "mean": 274.87,
+          "std": 2.9,
+          "n": 228
+        }
+      },
+      "objek": {
+        "sisi_panjang_cm": {
+          "median": null,
+          "mean": null,
+          "std": null,
+          "n": 0
+        },
+        "sisi_pendek_cm": {
+          "median": null,
+          "mean": null,
+          "std": null,
+          "n": 0
+        },
+        "jarak_cm": {
+          "median": null,
+          "mean": null,
+          "std": null,
+          "n": 0
+        }
+      }
+    }
+  }
+}
